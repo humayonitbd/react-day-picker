@@ -19,8 +19,8 @@
   "style": "dist/style.css",
   "scripts": {
     "prepublish": "pnpm build",
-    "build": "rimraf dist && rollup -c",
-    "build-watch": "rollup -c -w",
+    "build": "node init && rimraf dist && rollup -c",
+    "build-watch": "node init && rollup -c -w",
     "lint": "eslint .",
     "test": "jest",
     "test-watch": "jest --watch",
